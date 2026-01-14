@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Horario del Lavarropa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#7dd3fc">  
+</head>
+<body>
+
+  <div class="container">
+    <h2>🧺 Programador de Lavarropa</h2>
+
+    <label>Arranca en (horas)</label>
+    <input id="delayHoras" type="number" min="0" placeholder="Ej: 4">
+
+    <label>Programa</label>
+    <select id="programa">
+      <option value="75">Regular (1:15)</option>
+      <option value="47">Corto (0:47)</option>
+    </select>
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div id="resultado"></div>
+  </div>
+	<script>
+	  if ("serviceWorker" in navigator) {
+		navigator.serviceWorker.register("service-worker.js");
+	  }
+	</script>
+
+  <script src="app.js"></script>
+</body>
+</html>
